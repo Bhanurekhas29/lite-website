@@ -80,7 +80,7 @@ export default function ImageText({ section }) {
 
   return (
     <section className={`section${bg.className}`} style={bg.style} id={`section-${section.id}`}>
-      <div className={`container split${left ? ' split-reverse' : ''}${f.image_shape === 'wide' ? ' split-wide' : ''}`}>
+      <div className={`container split${left ? ' split-reverse' : ''}${f.image_shape === 'wide' ? ' split-wide' : ''}${f.image_shape === 'compact' ? ' split-compact' : ''}`}>
         <div className="split-text">
           <Eyebrow text={f.eyebrow} style={f.eyebrow_style} />
           <Heading text={f.heading} accent={f.heading_accent} newLine={f.accent_new_line} />

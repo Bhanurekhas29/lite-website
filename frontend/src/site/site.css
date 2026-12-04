@@ -996,3 +996,12 @@ section[id] { scroll-margin-top: 96px; }
 .contact-social a { background: var(--color-primary); color: var(--color-white); }
 .contact-social a:hover { background: #a3144c; color: var(--color-white); transform: translateY(-3px); }
 @media (prefers-reduced-motion: reduce) { .social-links a { transition: none; } }
+
+/* Small portrait (for example the founder's photo): a compact, centred head-and-shoulders picture */
+.split-compact .split-media { width: 100%; max-width: 260px; aspect-ratio: 4 / 5; justify-self: center; border-radius: 22px; }
+.split-compact .split-media img { object-position: center top; }
+@media (min-width: 768px) { .split-compact .split-media { max-width: 300px; } }
+@media (min-width: 1024px) {
+  .split.split-compact { grid-template-columns: 1.4fr .6fr; gap: 56px; }
+  .split-compact .split-media { max-width: 320px; }
+}

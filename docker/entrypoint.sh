@@ -9,4 +9,5 @@ php /var/www/backend/database/migrate_content_updates.php || true
 php /var/www/backend/database/migrate_our_work_videos.php || true
 php /var/www/backend/database/migrate_clear_social.php || true
 php /var/www/backend/database/migrate_contact_details.php || true
+php /var/www/backend/database/migrate_founder.php || true
 exec apache2-foreground

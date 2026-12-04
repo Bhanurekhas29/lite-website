@@ -152,7 +152,7 @@ final class Schemas
                     ['key' => 'image_position', 'label' => 'Image position', 'type' => 'select', 'default' => 'right',
                         'options' => ['right' => 'Right', 'left' => 'Left']],
                     ['key' => 'image_shape', 'label' => 'Image shape', 'type' => 'select', 'default' => 'portrait',
-                        'options' => ['portrait' => 'Tall (about the same size as the text)', 'wide' => 'Wide (larger landscape photo)']],
+                        'options' => ['portrait' => 'Tall (about the same size as the text)', 'wide' => 'Wide (larger landscape photo)', 'compact' => 'Small (head-and-shoulders portrait)']],
                     ['key' => 'frame', 'label' => 'Add a pink frame behind the image', 'type' => 'toggle', 'default' => '0'],
                     ['key' => 'badge', 'label' => 'Badge on the image', 'type' => 'text'],
                     ['key' => 'badge_image', 'label' => 'Handwritten note image (optional, replaces the badge text)', 'type' => 'image'],
